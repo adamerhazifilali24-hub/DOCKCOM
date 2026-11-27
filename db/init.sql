@@ -1,13 +1,12 @@
-CREATE DATABASE IF NOT EXISTS dbflask;
+CREATE DATABASE IF NOT EXISTS flaskdb;
 
-USE dbflask;
+USE flaskdb;
 
 CREATE TABLE IF NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(100) NOT NULL
+    name VARCHAR(100),
+    email TEXT
 );
 
-INSERT INTO users (name) VALUES
-('Alice'),
-('Bob'),
-('Charlie');
+INSERT INTO users (name)
+VALUES ('Salim'), ('Nour'), ('Youssef');
